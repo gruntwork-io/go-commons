@@ -5,6 +5,40 @@
 
 # Gruntwork Go Commons
 
+> ## ⚠️ This repository is archived and no longer maintained
+>
+> `go-commons` has reached the end of its journey. This repository will be archived on GitHub. It will remain available
+> in read-only form so existing users can browse the source, keep using the released versions, and fork the project if
+> they wish to carry it forward.
+>
+> **What this means:**
+>
+> - No new features, bug fixes, or security patches will be released by Gruntwork.
+> - Issues and pull requests will no longer be reviewed or accepted.
+> - The existing releases will remain available on the [Releases Page](/../../releases), and existing versions will keep
+>   resolving through the Go module proxy.
+> - The source code is open and can be forked under the terms of the existing [LICENSE](/LICENSE.txt).
+>
+> ### A brief eulogy
+>
+> `go-commons` (originally `gruntwork-cli`) was born so that every Gruntwork command-line tool did not have to
+> reinvent the same plumbing. It collected the small, repetitive pieces that nearly every CLI needs: entrypoint and
+> error handling, logging, shell command execution, file and SSH helpers, retries, and AWS helpers. For years it was the
+> shared foundation under tools such as `terragrunt`, `terratest`, `cloud-nuke`, `patcher`, and `git-xargs`.
+>
+> ### Why we're archiving it
+>
+> The functions in `go-commons` are small enough that each project is better off owning the few it actually uses than
+> depending on a shared library that has to be versioned and kept in sync across dozens of repositories. Gruntwork has
+> been removing `go-commons` from its active projects, and new development no longer depends on it. Projects that still
+> import it can keep pinning the released versions, copy the handful of helpers they need into their own codebase, or
+> fork the project. With no internal dependency driving development, continuing to maintain `go-commons` is no longer
+> the best use of effort — for us or for the community relying on it.
+>
+> Thank you to everyone who used `go-commons`, filed issues, or contributed PRs. It was a good run.
+
+---
+
 This repo contains common libraries and helpers used by Gruntwork for building CLI tools in Go.
 
 **NOTE: This repo was renamed from gruntwork-cli starting v0.8.0. Update your gruntwork-cli references to go-commons.**
